@@ -1,14 +1,14 @@
 {
   "model": "glove-wiki-gigaword-50",
   "layout_mode": "hybrid-semantic-systems-weighted-mds",
-  "post_count": 10,
-  "all_tag_count": 29,
-  "tag_count": 24,
+  "post_count": 11,
+  "all_tag_count": 31,
+  "tag_count": 26,
   "excluded_tag_count": 5,
-  "cluster_count": 2,
-  "system_count": 2,
+  "cluster_count": 3,
+  "system_count": 3,
   "layout_knn": 5,
-  "layout_stress": 51.258453,
+  "layout_stress": 103.696718,
   "layout_corpus_max_boost": 0.65,
   "layout_corpus_confidence_scale": 2.0,
   "system_collision_padding_ratio": 0.1,
@@ -66,7 +66,7 @@
     },
     {
       "tag": "python",
-      "count": 9,
+      "count": 10,
       "posts": [
         "a-little-help",
         "home",
@@ -74,6 +74,7 @@
         "let-go",
         "old-friends",
         "parenting-syntax",
+        "pause",
         "peace",
         "try-again",
         "work"
@@ -92,33 +93,29 @@
   "systems": [
     {
       "id": 0,
-      "size": 12,
+      "size": 10,
       "tags": [
         "acceptance",
         "change",
-        "equality",
-        "friendship",
         "hope",
-        "humanity",
-        "kindness",
-        "peace",
-        "rights",
+        "limits",
+        "planet",
+        "rest",
         "support",
+        "time",
         "trust",
         "vulnerability"
       ],
       "core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "change"
       ],
-      "label": "peace / support / hope",
-      "x": -0.47000327537815223,
-      "y": -0.07400496157551802
+      "label": "change",
+      "x": 0.5064198145418796,
+      "y": -0.07734909196943454
     },
     {
       "id": 1,
-      "size": 12,
+      "size": 10,
       "tags": [
         "care",
         "children",
@@ -128,17 +125,34 @@
         "life",
         "love",
         "parenting",
-        "planet",
         "relationships",
-        "time",
         "work"
       ],
       "core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "label": "life",
-      "x": 0.46226229293798027,
-      "y": 0.07581118690971807
+      "label": "life / care",
+      "x": -0.3798926844888054,
+      "y": -0.19472241689221143
+    },
+    {
+      "id": 2,
+      "size": 6,
+      "tags": [
+        "equality",
+        "friendship",
+        "humanity",
+        "kindness",
+        "peace",
+        "rights"
+      ],
+      "core_tags": [
+        "humanity"
+      ],
+      "label": "humanity",
+      "x": -0.2174638478224943,
+      "y": 0.4571305337142452
     }
   ],
   "nodes": [
@@ -146,11 +160,11 @@
       "tag": "acceptance",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.3117,
-      "attraction_visual": 0.432,
+      "attraction_strength": 0.3304,
+      "attraction_visual": 0.4505,
       "attraction_components": {
-        "raw": 3.2543,
-        "max_raw": 10.4394,
+        "raw": 3.2548,
+        "max_raw": 9.8502,
         "neighbor_count": 5
       },
       "intensity_components": {
@@ -163,22 +177,20 @@
       },
       "cluster": 0,
       "system_id": 0,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "change"
       ],
-      "system_label": "peace / support / hope",
+      "system_label": "change",
       "system_role": "member",
-      "x": -0.5865612906664517,
-      "y": -0.08128264361941355,
-      "label_priority": 0.6157,
+      "x": 0.5937880124606745,
+      "y": 0.3034727995576024,
+      "label_priority": 0.6168,
       "visibility_level": 2,
       "visibility_base_level": 2,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.8664,
+        "degree": 0.8695,
         "betweenness": 1.0
       },
       "posts": [
@@ -270,55 +282,67 @@
     },
     {
       "tag": "care",
-      "count": 1,
-      "weight": 3.0,
-      "attraction_strength": 0.5223,
-      "attraction_visual": 0.6265,
+      "count": 2,
+      "weight": 3.828,
+      "attraction_strength": 0.6811,
+      "attraction_visual": 0.7585,
       "attraction_components": {
-        "raw": 5.4523,
-        "max_raw": 10.4394,
-        "neighbor_count": 8
+        "raw": 6.7094,
+        "max_raw": 9.8502,
+        "neighbor_count": 10
       },
       "intensity_components": {
-        "frequency": 0.25,
+        "frequency": 0.5,
         "degree": 1.0,
-        "activation": 0.5,
-        "post_count": 1,
+        "activation": 0.7071,
+        "post_count": 2,
         "max_post_count": 4,
         "degree_centrality": 1.0
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
-      "system_role": "member",
-      "x": 0.13307847159647174,
-      "y": 0.07331734228926165,
-      "label_priority": 0.6275,
-      "visibility_level": 1,
-      "visibility_base_level": 1,
+      "system_label": "life / care",
+      "system_role": "core",
+      "x": -0.33424120803228285,
+      "y": -0.019732716433252282,
+      "label_priority": 0.7462,
+      "visibility_level": 0,
+      "visibility_base_level": 0,
       "priority_components": {
-        "frequency": 0.25,
-        "degree": 0.9,
+        "frequency": 0.5,
+        "degree": 0.9178,
         "betweenness": 1.0
       },
       "posts": [
-        "home"
+        "home",
+        "pause"
       ],
       "has_base_vector": true,
       "has_context_vector": true,
       "context": [
         {
           "tag": "environment",
-          "weight": 1.0,
+          "weight": 0.5,
+          "cooccurrence": 1
+        },
+        {
+          "tag": "limits",
+          "weight": 0.5,
           "cooccurrence": 1
         },
         {
           "tag": "planet",
-          "weight": 1.0,
+          "weight": 0.5,
+          "cooccurrence": 1
+        },
+        {
+          "tag": "rest",
+          "weight": 0.5,
           "cooccurrence": 1
         }
       ],
@@ -328,25 +352,25 @@
       "anchor_target_y": 0.0,
       "neighbors": [
         {
+          "tag": "rest",
+          "strength": 0.7776,
+          "semantic": 0.8471,
+          "cooccurrence": 1,
+          "jaccard": 0.5
+        },
+        {
+          "tag": "limits",
+          "strength": 0.7516,
+          "semantic": 0.8145,
+          "cooccurrence": 1,
+          "jaccard": 0.5
+        },
+        {
           "tag": "environment",
-          "strength": 0.8882,
-          "semantic": 0.8603,
+          "strength": 0.7093,
+          "semantic": 0.7616,
           "cooccurrence": 1,
-          "jaccard": 1.0
-        },
-        {
-          "tag": "planet",
-          "strength": 0.7455,
-          "semantic": 0.6818,
-          "cooccurrence": 1,
-          "jaccard": 1.0
-        },
-        {
-          "tag": "life",
-          "strength": 0.6429,
-          "semantic": 0.8036,
-          "cooccurrence": 0,
-          "jaccard": 0.0
+          "jaccard": 0.5
         }
       ],
       "semantic_neighbors": [
@@ -396,12 +420,12 @@
       "tag": "change",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.7105,
-      "attraction_visual": 0.7819,
+      "attraction_strength": 0.8267,
+      "attraction_visual": 0.872,
       "attraction_components": {
-        "raw": 7.4172,
-        "max_raw": 10.4394,
-        "neighbor_count": 11
+        "raw": 8.1435,
+        "max_raw": 9.8502,
+        "neighbor_count": 12
       },
       "intensity_components": {
         "frequency": 0.25,
@@ -413,22 +437,20 @@
       },
       "cluster": 0,
       "system_id": 0,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "change"
       ],
-      "system_label": "peace / support / hope",
-      "system_role": "member",
-      "x": -0.10462420201251729,
-      "y": -0.31134159492670926,
-      "label_priority": 0.6382,
+      "system_label": "change",
+      "system_role": "core",
+      "x": 0.7039716379708697,
+      "y": -0.08107747957922579,
+      "label_priority": 0.6418,
       "visibility_level": 0,
       "visibility_base_level": 0,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.9307,
+        "degree": 0.9408,
         "betweenness": 1.0
       },
       "posts": [
@@ -507,14 +529,14 @@
           "distance": 0.7173
         },
         {
-          "tag": "support",
-          "affinity": 0.7317,
-          "semantic": 0.7317,
+          "tag": "limits",
+          "affinity": 0.735,
+          "semantic": 0.735,
           "cooccurrence": 0,
           "jaccard": 0.0,
           "corpus_confidence": 0.0,
           "corpus_signal": 0.0,
-          "distance": 0.7326
+          "distance": 0.728
         }
       ]
     },
@@ -522,12 +544,12 @@
       "tag": "children",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.345,
-      "attraction_visual": 0.4647,
+      "attraction_strength": 0.4309,
+      "attraction_visual": 0.5455,
       "attraction_components": {
-        "raw": 3.6012,
-        "max_raw": 10.4394,
-        "neighbor_count": 5
+        "raw": 4.2449,
+        "max_raw": 9.8502,
+        "neighbor_count": 6
       },
       "intensity_components": {
         "frequency": 0.25,
@@ -539,20 +561,21 @@
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "member",
-      "x": 0.5795134194590731,
-      "y": 0.24079326397106227,
-      "label_priority": 0.6118,
-      "visibility_level": 3,
+      "x": -0.5066634111021737,
+      "y": -0.3703664682014141,
+      "label_priority": 0.6088,
+      "visibility_level": 2,
       "visibility_base_level": 2,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.855,
+        "degree": 0.8464,
         "betweenness": 1.0
       },
       "posts": [
@@ -651,11 +674,11 @@
       "tag": "environment",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.3576,
-      "attraction_visual": 0.477,
+      "attraction_strength": 0.3736,
+      "attraction_visual": 0.4922,
       "attraction_components": {
-        "raw": 3.7335,
-        "max_raw": 10.4394,
+        "raw": 3.6797,
+        "max_raw": 9.8502,
         "neighbor_count": 6
       },
       "intensity_components": {
@@ -668,20 +691,21 @@
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "member",
-      "x": 0.5214840599471852,
-      "y": -0.3339840064490077,
-      "label_priority": 0.5986,
-      "visibility_level": 2,
-      "visibility_base_level": 2,
+      "x": 0.17441535238346798,
+      "y": -0.35124941629267464,
+      "label_priority": 0.5866,
+      "visibility_level": 3,
+      "visibility_base_level": 3,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.8174,
+        "degree": 0.7833,
         "betweenness": 1.0
       },
       "posts": [
@@ -691,13 +715,13 @@
       "has_context_vector": true,
       "context": [
         {
-          "tag": "care",
+          "tag": "planet",
           "weight": 1.0,
           "cooccurrence": 1
         },
         {
-          "tag": "planet",
-          "weight": 1.0,
+          "tag": "care",
+          "weight": 0.5,
           "cooccurrence": 1
         }
       ],
@@ -707,23 +731,23 @@
       "anchor_target_y": 0.0,
       "neighbors": [
         {
-          "tag": "care",
-          "strength": 0.8882,
-          "semantic": 0.8603,
+          "tag": "planet",
+          "strength": 0.8853,
+          "semantic": 0.8566,
           "cooccurrence": 1,
           "jaccard": 1.0
         },
         {
-          "tag": "planet",
-          "strength": 0.8548,
-          "semantic": 0.8185,
+          "tag": "care",
+          "strength": 0.7093,
+          "semantic": 0.7616,
           "cooccurrence": 1,
-          "jaccard": 1.0
+          "jaccard": 0.5
         },
         {
           "tag": "experience",
-          "strength": 0.5808,
-          "semantic": 0.726,
+          "strength": 0.5611,
+          "semantic": 0.7014,
           "cooccurrence": 0,
           "jaccard": 0.0
         }
@@ -740,16 +764,6 @@
           "distance": 0.7827
         },
         {
-          "tag": "care",
-          "affinity": 0.6867,
-          "semantic": 0.579,
-          "cooccurrence": 1,
-          "jaccard": 1.0,
-          "corpus_confidence": 0.3935,
-          "corpus_signal": 0.3935,
-          "distance": 0.7916
-        },
-        {
           "tag": "experience",
           "affinity": 0.634,
           "semantic": 0.634,
@@ -758,6 +772,16 @@
           "corpus_confidence": 0.0,
           "corpus_signal": 0.0,
           "distance": 0.8556
+        },
+        {
+          "tag": "care",
+          "affinity": 0.6328,
+          "semantic": 0.579,
+          "cooccurrence": 1,
+          "jaccard": 0.5,
+          "corpus_confidence": 0.3935,
+          "corpus_signal": 0.1967,
+          "distance": 0.8569
         },
         {
           "tag": "work",
@@ -774,41 +798,39 @@
     {
       "tag": "equality",
       "count": 1,
-      "weight": 2.956,
-      "attraction_strength": 0.353,
-      "attraction_visual": 0.4725,
+      "weight": 2.96,
+      "attraction_strength": 0.3742,
+      "attraction_visual": 0.4927,
       "attraction_components": {
         "raw": 3.6856,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 6
       },
       "intensity_components": {
         "frequency": 0.25,
-        "degree": 0.9565,
-        "activation": 0.489,
+        "degree": 0.96,
+        "activation": 0.4899,
         "post_count": 1,
         "max_post_count": 4,
-        "degree_centrality": 0.9565
+        "degree_centrality": 0.96
       },
-      "cluster": 0,
-      "system_id": 0,
-      "system_size": 12,
+      "cluster": 2,
+      "system_id": 2,
+      "system_size": 6,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "humanity"
       ],
-      "system_label": "peace / support / hope",
+      "system_label": "humanity",
       "system_role": "member",
-      "x": -0.7916969219846102,
-      "y": 0.007110961957754112,
-      "label_priority": 0.4289,
+      "x": -0.1744864486326429,
+      "y": 0.6090744495397125,
+      "label_priority": 0.4268,
       "visibility_level": 3,
       "visibility_base_level": 3,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.7681,
-        "betweenness": 0.2378
+        "degree": 0.7616,
+        "betweenness": 0.2389
       },
       "posts": [
         "human-rights"
@@ -901,12 +923,12 @@
       "tag": "experience",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.7298,
-      "attraction_visual": 0.7971,
+      "attraction_strength": 0.7335,
+      "attraction_visual": 0.8,
       "attraction_components": {
-        "raw": 7.6183,
-        "max_raw": 10.4394,
-        "neighbor_count": 11
+        "raw": 7.2255,
+        "max_raw": 9.8502,
+        "neighbor_count": 10
       },
       "intensity_components": {
         "frequency": 0.25,
@@ -918,20 +940,21 @@
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "member",
-      "x": 0.5016483140042455,
-      "y": 0.0351333001271794,
-      "label_priority": 0.6449,
+      "x": -0.25591132497147834,
+      "y": -0.31348449578454074,
+      "label_priority": 0.6427,
       "visibility_level": 0,
       "visibility_base_level": 0,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.9497,
+        "degree": 0.9435,
         "betweenness": 1.0
       },
       "posts": [
@@ -1025,11 +1048,11 @@
       "tag": "friendship",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.4186,
-      "attraction_visual": 0.5342,
+      "attraction_strength": 0.4436,
+      "attraction_visual": 0.557,
       "attraction_components": {
         "raw": 4.3695,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 7
       },
       "intensity_components": {
@@ -1040,24 +1063,22 @@
         "max_post_count": 4,
         "degree_centrality": 1.0
       },
-      "cluster": 0,
-      "system_id": 0,
-      "system_size": 12,
+      "cluster": 2,
+      "system_id": 2,
+      "system_size": 6,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "humanity"
       ],
-      "system_label": "peace / support / hope",
+      "system_label": "humanity",
       "system_role": "member",
-      "x": -0.4325644853242364,
-      "y": 0.11083337332739529,
-      "label_priority": 0.6207,
-      "visibility_level": 2,
+      "x": -0.3177311943875663,
+      "y": 0.4007476532294881,
+      "label_priority": 0.6151,
+      "visibility_level": 3,
       "visibility_base_level": 2,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.8806,
+        "degree": 0.8646,
         "betweenness": 1.0
       },
       "posts": [
@@ -1151,12 +1172,12 @@
       "tag": "hope",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.6518,
-      "attraction_visual": 0.7348,
+      "attraction_strength": 0.7685,
+      "attraction_visual": 0.8273,
       "attraction_components": {
-        "raw": 6.8044,
-        "max_raw": 10.4394,
-        "neighbor_count": 10
+        "raw": 7.5699,
+        "max_raw": 9.8502,
+        "neighbor_count": 11
       },
       "intensity_components": {
         "frequency": 0.25,
@@ -1168,22 +1189,20 @@
       },
       "cluster": 0,
       "system_id": 0,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "change"
       ],
-      "system_label": "peace / support / hope",
-      "system_role": "core",
-      "x": -0.26805568116677525,
-      "y": -0.17255851998748906,
-      "label_priority": 0.6355,
+      "system_label": "change",
+      "system_role": "member",
+      "x": 0.4751413291145565,
+      "y": 0.018001860275547683,
+      "label_priority": 0.6329,
       "visibility_level": 1,
       "visibility_base_level": 1,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.9227,
+        "degree": 0.9154,
         "betweenness": 1.0
       },
       "posts": [
@@ -1242,6 +1261,16 @@
           "distance": 0.6675
         },
         {
+          "tag": "rest",
+          "affinity": 0.7654,
+          "semantic": 0.7654,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.6849
+        },
+        {
           "tag": "peace",
           "affinity": 0.7478,
           "semantic": 0.7478,
@@ -1260,16 +1289,6 @@
           "corpus_confidence": 0.0,
           "corpus_signal": 0.0,
           "distance": 0.711
-        },
-        {
-          "tag": "life",
-          "affinity": 0.7146,
-          "semantic": 0.7146,
-          "cooccurrence": 0,
-          "jaccard": 0.0,
-          "corpus_confidence": 0.0,
-          "corpus_signal": 0.0,
-          "distance": 0.7555
         }
       ]
     },
@@ -1277,11 +1296,11 @@
       "tag": "humanity",
       "count": 4,
       "weight": 5.0,
-      "attraction_strength": 0.2882,
-      "attraction_visual": 0.4083,
+      "attraction_strength": 0.3054,
+      "attraction_visual": 0.4257,
       "attraction_components": {
         "raw": 3.0086,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 5
       },
       "intensity_components": {
@@ -1292,24 +1311,22 @@
         "max_post_count": 4,
         "degree_centrality": 1.0
       },
-      "cluster": 0,
-      "system_id": 0,
-      "system_size": 12,
+      "cluster": 2,
+      "system_id": 2,
+      "system_size": 6,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "humanity"
       ],
-      "system_label": "peace / support / hope",
-      "system_role": "member",
-      "x": -0.6544060365711686,
-      "y": 0.15315532038690455,
-      "label_priority": 0.9484,
+      "system_label": "humanity",
+      "system_role": "core",
+      "x": -0.44851485011573977,
+      "y": 0.46852514721888133,
+      "label_priority": 0.9439,
       "visibility_level": 0,
       "visibility_base_level": 0,
       "priority_components": {
         "frequency": 1.0,
-        "degree": 0.8527,
+        "degree": 0.8396,
         "betweenness": 1.0
       },
       "posts": [
@@ -1435,41 +1452,39 @@
     {
       "tag": "kindness",
       "count": 1,
-      "weight": 2.956,
-      "attraction_strength": 0.2593,
-      "attraction_visual": 0.3783,
+      "weight": 2.96,
+      "attraction_strength": 0.2748,
+      "attraction_visual": 0.3945,
       "attraction_components": {
         "raw": 2.7065,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 5
       },
       "intensity_components": {
         "frequency": 0.25,
-        "degree": 0.9565,
-        "activation": 0.489,
+        "degree": 0.96,
+        "activation": 0.4899,
         "post_count": 1,
         "max_post_count": 4,
-        "degree_centrality": 0.9565
+        "degree_centrality": 0.96
       },
-      "cluster": 0,
-      "system_id": 0,
-      "system_size": 12,
+      "cluster": 2,
+      "system_id": 2,
+      "system_size": 6,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "humanity"
       ],
-      "system_label": "peace / support / hope",
+      "system_label": "humanity",
       "system_role": "member",
-      "x": -0.5455930972301063,
-      "y": 0.39569988543612444,
-      "label_priority": 0.4242,
+      "x": -0.7226857544769506,
+      "y": 0.4076877319937776,
+      "label_priority": 0.4178,
       "visibility_level": 3,
       "visibility_base_level": 3,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.7548,
-        "betweenness": 0.2378
+        "degree": 0.7358,
+        "betweenness": 0.2389
       },
       "posts": [
         "try-again"
@@ -1562,11 +1577,11 @@
       "tag": "learning",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.4178,
-      "attraction_visual": 0.5335,
+      "attraction_strength": 0.4428,
+      "attraction_visual": 0.5563,
       "attraction_components": {
         "raw": 4.3617,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 6
       },
       "intensity_components": {
@@ -1579,20 +1594,21 @@
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "member",
-      "x": 0.6764286326054236,
-      "y": 0.06997315628225109,
-      "label_priority": 0.6293,
+      "x": -0.42663042501018056,
+      "y": -0.27575564763343297,
+      "label_priority": 0.6263,
       "visibility_level": 3,
       "visibility_base_level": 1,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.9051,
+        "degree": 0.8967,
         "betweenness": 1.0
       },
       "posts": [
@@ -1689,9 +1705,9 @@
       "attraction_strength": 1.0,
       "attraction_visual": 1.0,
       "attraction_components": {
-        "raw": 10.4394,
-        "max_raw": 10.4394,
-        "neighbor_count": 15
+        "raw": 9.8502,
+        "max_raw": 9.8502,
+        "neighbor_count": 14
       },
       "intensity_components": {
         "frequency": 0.5,
@@ -1703,14 +1719,15 @@
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "core",
-      "x": 0.32256092227394834,
-      "y": 0.05812640083402737,
+      "x": -0.2994564339947867,
+      "y": -0.15095987803168937,
       "label_priority": 0.775,
       "visibility_level": 0,
       "visibility_base_level": 0,
@@ -1808,14 +1825,138 @@
       ]
     },
     {
+      "tag": "limits",
+      "count": 1,
+      "weight": 3.0,
+      "attraction_strength": 0.3933,
+      "attraction_visual": 0.5108,
+      "attraction_components": {
+        "raw": 3.8745,
+        "max_raw": 9.8502,
+        "neighbor_count": 6
+      },
+      "intensity_components": {
+        "frequency": 0.25,
+        "degree": 1.0,
+        "activation": 0.5,
+        "post_count": 1,
+        "max_post_count": 4,
+        "degree_centrality": 1.0
+      },
+      "cluster": 0,
+      "system_id": 0,
+      "system_size": 10,
+      "system_core_tags": [
+        "change"
+      ],
+      "system_label": "change",
+      "system_role": "member",
+      "x": 0.8564991243428096,
+      "y": 0.001924941634681776,
+      "label_priority": 0.5961,
+      "visibility_level": 2,
+      "visibility_base_level": 2,
+      "priority_components": {
+        "frequency": 0.25,
+        "degree": 0.8103,
+        "betweenness": 1.0
+      },
+      "posts": [
+        "pause"
+      ],
+      "has_base_vector": true,
+      "has_context_vector": true,
+      "context": [
+        {
+          "tag": "rest",
+          "weight": 1.0,
+          "cooccurrence": 1
+        },
+        {
+          "tag": "care",
+          "weight": 0.5,
+          "cooccurrence": 1
+        }
+      ],
+      "anchors": [],
+      "anchor_scores": [],
+      "anchor_target_x": 0.0,
+      "anchor_target_y": 0.0,
+      "neighbors": [
+        {
+          "tag": "rest",
+          "strength": 0.91,
+          "semantic": 0.8876,
+          "cooccurrence": 1,
+          "jaccard": 1.0
+        },
+        {
+          "tag": "care",
+          "strength": 0.7516,
+          "semantic": 0.8145,
+          "cooccurrence": 1,
+          "jaccard": 0.5
+        },
+        {
+          "tag": "change",
+          "strength": 0.657,
+          "semantic": 0.8213,
+          "cooccurrence": 0,
+          "jaccard": 0.0
+        }
+      ],
+      "semantic_neighbors": [
+        {
+          "tag": "change",
+          "affinity": 0.735,
+          "semantic": 0.735,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.728
+        },
+        {
+          "tag": "rest",
+          "affinity": 0.6899,
+          "semantic": 0.5833,
+          "cooccurrence": 1,
+          "jaccard": 1.0,
+          "corpus_confidence": 0.3935,
+          "corpus_signal": 0.3935,
+          "distance": 0.7876
+        },
+        {
+          "tag": "rights",
+          "affinity": 0.6351,
+          "semantic": 0.6351,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.8543
+        },
+        {
+          "tag": "care",
+          "affinity": 0.6236,
+          "semantic": 0.5684,
+          "cooccurrence": 1,
+          "jaccard": 0.5,
+          "corpus_confidence": 0.3935,
+          "corpus_signal": 0.1967,
+          "distance": 0.8676
+        }
+      ]
+    },
+    {
       "tag": "love",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.5183,
-      "attraction_visual": 0.623,
+      "attraction_strength": 0.5493,
+      "attraction_visual": 0.6497,
       "attraction_components": {
         "raw": 5.4111,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 8
       },
       "intensity_components": {
@@ -1828,20 +1969,21 @@
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "member",
-      "x": 0.2179817226498081,
-      "y": 0.24170773145366758,
-      "label_priority": 0.62,
-      "visibility_level": 3,
+      "x": -0.5588376616578645,
+      "y": -0.15382442742790423,
+      "label_priority": 0.6149,
+      "visibility_level": 2,
       "visibility_base_level": 2,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.8785,
+        "degree": 0.864,
         "betweenness": 1.0
       },
       "posts": [
@@ -1939,38 +2081,39 @@
     {
       "tag": "parenting",
       "count": 1,
-      "weight": 2.911,
-      "attraction_strength": 0.297,
-      "attraction_visual": 0.4172,
+      "weight": 2.918,
+      "attraction_strength": 0.3148,
+      "attraction_visual": 0.4351,
       "attraction_components": {
         "raw": 3.1005,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 5
       },
       "intensity_components": {
         "frequency": 0.25,
-        "degree": 0.913,
-        "activation": 0.4778,
+        "degree": 0.92,
+        "activation": 0.4796,
         "post_count": 1,
         "max_post_count": 4,
-        "degree_centrality": 0.913
+        "degree_centrality": 0.92
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "member",
-      "x": 0.3261041814750473,
-      "y": 0.5220858519015446,
-      "label_priority": 0.3633,
+      "x": -0.8564991243428096,
+      "y": -0.10816542225568058,
+      "label_priority": 0.3579,
       "visibility_level": 3,
       "visibility_base_level": 3,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.7166,
+        "degree": 0.701,
         "betweenness": 0.0
       },
       "posts": [
@@ -2068,41 +2211,39 @@
     {
       "tag": "peace",
       "count": 1,
-      "weight": 2.956,
-      "attraction_strength": 0.4922,
-      "attraction_visual": 0.6002,
+      "weight": 2.96,
+      "attraction_strength": 0.4617,
+      "attraction_visual": 0.5732,
       "attraction_components": {
-        "raw": 5.1378,
-        "max_raw": 10.4394,
-        "neighbor_count": 8
+        "raw": 4.5476,
+        "max_raw": 9.8502,
+        "neighbor_count": 7
       },
       "intensity_components": {
         "frequency": 0.25,
-        "degree": 0.9565,
-        "activation": 0.489,
+        "degree": 0.96,
+        "activation": 0.4899,
         "post_count": 1,
         "max_post_count": 4,
-        "degree_centrality": 0.9565
+        "degree_centrality": 0.96
       },
-      "cluster": 0,
-      "system_id": 0,
-      "system_size": 12,
+      "cluster": 2,
+      "system_id": 2,
+      "system_size": 6,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "humanity"
       ],
-      "system_label": "peace / support / hope",
-      "system_role": "core",
-      "x": -0.4886134296458252,
-      "y": -0.3943697750537694,
-      "label_priority": 0.4782,
+      "system_label": "humanity",
+      "system_role": "member",
+      "x": 0.30052502133989967,
+      "y": 0.4230685327281977,
+      "label_priority": 0.4767,
       "visibility_level": 3,
       "visibility_base_level": 3,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.7594,
-        "betweenness": 0.4994
+        "degree": 0.7551,
+        "betweenness": 0.4995
       },
       "posts": [
         "peace"
@@ -2189,38 +2330,38 @@
     {
       "tag": "planet",
       "count": 1,
-      "weight": 2.865,
-      "attraction_strength": 0.2286,
-      "attraction_visual": 0.3456,
+      "weight": 2.876,
+      "attraction_strength": 0.2452,
+      "attraction_visual": 0.3634,
       "attraction_components": {
-        "raw": 2.3866,
-        "max_raw": 10.4394,
+        "raw": 2.4151,
+        "max_raw": 9.8502,
         "neighbor_count": 5
       },
       "intensity_components": {
         "frequency": 0.25,
-        "degree": 0.8696,
-        "activation": 0.4663,
+        "degree": 0.88,
+        "activation": 0.469,
         "post_count": 1,
         "max_post_count": 4,
-        "degree_centrality": 0.8696
+        "degree_centrality": 0.88
       },
-      "cluster": 1,
-      "system_id": 1,
-      "system_size": 12,
+      "cluster": 0,
+      "system_id": 0,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "change"
       ],
-      "system_label": "life",
+      "system_label": "change",
       "system_role": "member",
-      "x": 0.8564991243428096,
-      "y": -0.0010125556158685962,
-      "label_priority": 0.3292,
+      "x": 0.33873177174714125,
+      "y": -0.5526264440637242,
+      "label_priority": 0.3224,
       "visibility_level": 3,
       "visibility_base_level": 3,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.6191,
+        "degree": 0.5998,
         "betweenness": 0.0
       },
       "posts": [
@@ -2230,13 +2371,13 @@
       "has_context_vector": true,
       "context": [
         {
-          "tag": "care",
+          "tag": "environment",
           "weight": 1.0,
           "cooccurrence": 1
         },
         {
-          "tag": "environment",
-          "weight": 1.0,
+          "tag": "care",
+          "weight": 0.5,
           "cooccurrence": 1
         }
       ],
@@ -2247,22 +2388,22 @@
       "neighbors": [
         {
           "tag": "environment",
-          "strength": 0.8548,
-          "semantic": 0.8185,
+          "strength": 0.8853,
+          "semantic": 0.8566,
           "cooccurrence": 1,
           "jaccard": 1.0
         },
         {
           "tag": "care",
-          "strength": 0.7455,
-          "semantic": 0.6818,
+          "strength": 0.5666,
+          "semantic": 0.5832,
           "cooccurrence": 1,
-          "jaccard": 1.0
+          "jaccard": 0.5
         },
         {
           "tag": "life",
-          "strength": 0.5227,
-          "semantic": 0.6533,
+          "strength": 0.506,
+          "semantic": 0.6325,
           "cooccurrence": 0,
           "jaccard": 0.0
         }
@@ -2314,11 +2455,11 @@
       "tag": "relationships",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.3229,
-      "attraction_visual": 0.4432,
+      "attraction_strength": 0.3422,
+      "attraction_visual": 0.4621,
       "attraction_components": {
         "raw": 3.3712,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 5
       },
       "intensity_components": {
@@ -2331,20 +2472,21 @@
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "member",
-      "x": 0.4034686235118467,
-      "y": 0.3037394187839428,
-      "label_priority": 0.628,
+      "x": -0.6183698284620636,
+      "y": -0.012787817097462337,
+      "label_priority": 0.6238,
       "visibility_level": 1,
       "visibility_base_level": 1,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.9015,
+        "degree": 0.8894,
         "betweenness": 1.0
       },
       "posts": [
@@ -2435,15 +2577,15 @@
       ]
     },
     {
-      "tag": "rights",
+      "tag": "rest",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.373,
-      "attraction_visual": 0.4916,
+      "attraction_strength": 0.6391,
+      "attraction_visual": 0.7244,
       "attraction_components": {
-        "raw": 3.8934,
-        "max_raw": 10.4394,
-        "neighbor_count": 6
+        "raw": 6.2952,
+        "max_raw": 9.8502,
+        "neighbor_count": 9
       },
       "intensity_components": {
         "frequency": 0.25,
@@ -2455,22 +2597,144 @@
       },
       "cluster": 0,
       "system_id": 0,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "change"
       ],
-      "system_label": "peace / support / hope",
+      "system_label": "change",
       "system_role": "member",
-      "x": -0.6673587990221852,
-      "y": -0.2042419416783356,
-      "label_priority": 0.5972,
-      "visibility_level": 3,
-      "visibility_base_level": 3,
+      "x": 0.671017981587439,
+      "y": -0.23335268570694462,
+      "label_priority": 0.6198,
+      "visibility_level": 2,
+      "visibility_base_level": 2,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.8133,
+        "degree": 0.878,
+        "betweenness": 1.0
+      },
+      "posts": [
+        "pause"
+      ],
+      "has_base_vector": true,
+      "has_context_vector": true,
+      "context": [
+        {
+          "tag": "limits",
+          "weight": 1.0,
+          "cooccurrence": 1
+        },
+        {
+          "tag": "care",
+          "weight": 0.5,
+          "cooccurrence": 1
+        }
+      ],
+      "anchors": [],
+      "anchor_scores": [],
+      "anchor_target_x": 0.0,
+      "anchor_target_y": 0.0,
+      "neighbors": [
+        {
+          "tag": "limits",
+          "strength": 0.91,
+          "semantic": 0.8876,
+          "cooccurrence": 1,
+          "jaccard": 1.0
+        },
+        {
+          "tag": "care",
+          "strength": 0.7776,
+          "semantic": 0.8471,
+          "cooccurrence": 1,
+          "jaccard": 0.5
+        },
+        {
+          "tag": "time",
+          "strength": 0.6919,
+          "semantic": 0.8649,
+          "cooccurrence": 0,
+          "jaccard": 0.0
+        }
+      ],
+      "semantic_neighbors": [
+        {
+          "tag": "time",
+          "affinity": 0.8811,
+          "semantic": 0.8811,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.4877
+        },
+        {
+          "tag": "hope",
+          "affinity": 0.7654,
+          "semantic": 0.7654,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.6849
+        },
+        {
+          "tag": "life",
+          "affinity": 0.7452,
+          "semantic": 0.7452,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.7139
+        },
+        {
+          "tag": "work",
+          "affinity": 0.7388,
+          "semantic": 0.7388,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.7227
+        }
+      ]
+    },
+    {
+      "tag": "rights",
+      "count": 1,
+      "weight": 3.0,
+      "attraction_strength": 0.3985,
+      "attraction_visual": 0.5156,
+      "attraction_components": {
+        "raw": 3.9253,
+        "max_raw": 9.8502,
+        "neighbor_count": 6
+      },
+      "intensity_components": {
+        "frequency": 0.25,
+        "degree": 1.0,
+        "activation": 0.5,
+        "post_count": 1,
+        "max_post_count": 4,
+        "degree_centrality": 1.0
+      },
+      "cluster": 2,
+      "system_id": 2,
+      "system_size": 6,
+      "system_core_tags": [
+        "humanity"
+      ],
+      "system_label": "humanity",
+      "system_role": "member",
+      "x": 0.0581101393380341,
+      "y": 0.4336796875754142,
+      "label_priority": 0.5967,
+      "visibility_level": 2,
+      "visibility_base_level": 2,
+      "priority_components": {
+        "frequency": 0.25,
+        "degree": 0.8119,
         "betweenness": 1.0
       },
       "posts": [
@@ -2539,6 +2803,16 @@
           "distance": 0.7784
         },
         {
+          "tag": "limits",
+          "affinity": 0.6351,
+          "semantic": 0.6351,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.8543
+        },
+        {
           "tag": "humanity",
           "affinity": 0.6299,
           "semantic": 0.6047,
@@ -2547,16 +2821,6 @@
           "corpus_confidence": 0.3935,
           "corpus_signal": 0.0984,
           "distance": 0.8603
-        },
-        {
-          "tag": "peace",
-          "affinity": 0.6058,
-          "semantic": 0.6058,
-          "cooccurrence": 0,
-          "jaccard": 0.0,
-          "corpus_confidence": 0.0,
-          "corpus_signal": 0.0,
-          "distance": 0.8879
         }
       ]
     },
@@ -2564,12 +2828,12 @@
       "tag": "support",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.4547,
-      "attraction_visual": 0.567,
+      "attraction_strength": 0.5428,
+      "attraction_visual": 0.6441,
       "attraction_components": {
-        "raw": 4.7466,
-        "max_raw": 10.4394,
-        "neighbor_count": 7
+        "raw": 5.3468,
+        "max_raw": 9.8502,
+        "neighbor_count": 8
       },
       "intensity_components": {
         "frequency": 0.25,
@@ -2581,22 +2845,20 @@
       },
       "cluster": 0,
       "system_id": 0,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "change"
       ],
-      "system_label": "peace / support / hope",
-      "system_role": "core",
-      "x": -0.24436908961250964,
-      "y": -0.3948953549986379,
-      "label_priority": 0.6229,
-      "visibility_level": 2,
-      "visibility_base_level": 2,
+      "system_label": "change",
+      "system_role": "member",
+      "x": 0.6934199387501544,
+      "y": 0.047616277711491455,
+      "label_priority": 0.6235,
+      "visibility_level": 1,
+      "visibility_base_level": 1,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.8868,
+        "degree": 0.8887,
         "betweenness": 1.0
       },
       "posts": [
@@ -2690,12 +2952,12 @@
       "tag": "time",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.4773,
-      "attraction_visual": 0.5871,
+      "attraction_strength": 0.5953,
+      "attraction_visual": 0.6884,
       "attraction_components": {
-        "raw": 4.9829,
-        "max_raw": 10.4394,
-        "neighbor_count": 7
+        "raw": 5.864,
+        "max_raw": 9.8502,
+        "neighbor_count": 8
       },
       "intensity_components": {
         "frequency": 0.25,
@@ -2705,22 +2967,22 @@
         "max_post_count": 4,
         "degree_centrality": 1.0
       },
-      "cluster": 1,
-      "system_id": 1,
-      "system_size": 12,
+      "cluster": 0,
+      "system_id": 0,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "change"
       ],
-      "system_label": "life",
+      "system_label": "change",
       "system_role": "member",
-      "x": 0.5830815383380914,
-      "y": -0.17997632634541755,
-      "label_priority": 0.638,
+      "x": 0.5272747004301496,
+      "y": -0.2958435430745523,
+      "label_priority": 0.6403,
       "visibility_level": 1,
       "visibility_base_level": 1,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.93,
+        "degree": 0.9367,
         "betweenness": 1.0
       },
       "posts": [
@@ -2769,6 +3031,16 @@
       ],
       "semantic_neighbors": [
         {
+          "tag": "rest",
+          "affinity": 0.8811,
+          "semantic": 0.8811,
+          "cooccurrence": 0,
+          "jaccard": 0.0,
+          "corpus_confidence": 0.0,
+          "corpus_signal": 0.0,
+          "distance": 0.4877
+        },
+        {
           "tag": "work",
           "affinity": 0.7913,
           "semantic": 0.7913,
@@ -2797,16 +3069,6 @@
           "corpus_confidence": 0.0,
           "corpus_signal": 0.0,
           "distance": 0.6605
-        },
-        {
-          "tag": "experience",
-          "affinity": 0.7558,
-          "semantic": 0.7558,
-          "cooccurrence": 0,
-          "jaccard": 0.0,
-          "corpus_confidence": 0.0,
-          "corpus_signal": 0.0,
-          "distance": 0.6989
         }
       ]
     },
@@ -2814,11 +3076,11 @@
       "tag": "trust",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.3413,
-      "attraction_visual": 0.4611,
+      "attraction_strength": 0.3617,
+      "attraction_visual": 0.4808,
       "attraction_components": {
         "raw": 3.5626,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 6
       },
       "intensity_components": {
@@ -2831,22 +3093,20 @@
       },
       "cluster": 0,
       "system_id": 0,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "change"
       ],
-      "system_label": "peace / support / hope",
+      "system_label": "change",
       "system_role": "member",
-      "x": -0.548801935486487,
-      "y": -0.27997838955573445,
-      "label_priority": 0.6109,
+      "x": 0.31274351726104876,
+      "y": 0.24754315777111188,
+      "label_priority": 0.61,
       "visibility_level": 2,
       "visibility_base_level": 2,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.8527,
+        "degree": 0.85,
         "betweenness": 1.0
       },
       "posts": [
@@ -2887,8 +3147,8 @@
         },
         {
           "tag": "care",
-          "strength": 0.5924,
-          "semantic": 0.7405,
+          "strength": 0.5991,
+          "semantic": 0.7489,
           "cooccurrence": 0,
           "jaccard": 0.0
         }
@@ -2940,11 +3200,11 @@
       "tag": "vulnerability",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.2441,
-      "attraction_visual": 0.3623,
+      "attraction_strength": 0.2587,
+      "attraction_visual": 0.3778,
       "attraction_components": {
         "raw": 2.5482,
-        "max_raw": 10.4394,
+        "max_raw": 9.8502,
         "neighbor_count": 5
       },
       "intensity_components": {
@@ -2957,22 +3217,20 @@
       },
       "cluster": 0,
       "system_id": 0,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "peace",
-        "support",
-        "hope"
+        "change"
       ],
-      "system_label": "peace / support / hope",
+      "system_label": "change",
       "system_role": "member",
-      "x": -0.30739433581495385,
-      "y": 0.2838091398056945,
-      "label_priority": 0.5808,
+      "x": -0.10838986824604739,
+      "y": -0.22914980422033385,
+      "label_priority": 0.5776,
       "visibility_level": 3,
       "visibility_base_level": 3,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.7665,
+        "degree": 0.7573,
         "betweenness": 1.0
       },
       "posts": [
@@ -3066,12 +3324,12 @@
       "tag": "work",
       "count": 1,
       "weight": 3.0,
-      "attraction_strength": 0.5756,
-      "attraction_visual": 0.6718,
+      "attraction_strength": 0.685,
+      "attraction_visual": 0.7616,
       "attraction_components": {
-        "raw": 6.0086,
-        "max_raw": 10.4394,
-        "neighbor_count": 8
+        "raw": 6.7474,
+        "max_raw": 9.8502,
+        "neighbor_count": 9
       },
       "intensity_components": {
         "frequency": 0.25,
@@ -3083,20 +3341,21 @@
       },
       "cluster": 1,
       "system_id": 1,
-      "system_size": 12,
+      "system_size": 10,
       "system_core_tags": [
-        "life"
+        "life",
+        "care"
       ],
-      "system_label": "life",
+      "system_label": "life / care",
       "system_role": "member",
-      "x": 0.42529850505181277,
-      "y": -0.12016933431602615,
-      "label_priority": 0.6399,
-      "visibility_level": 0,
-      "visibility_base_level": 0,
+      "x": -0.11673277969788301,
+      "y": -0.19089787976406297,
+      "label_priority": 0.6397,
+      "visibility_level": 1,
+      "visibility_base_level": 1,
       "priority_components": {
         "frequency": 0.25,
-        "degree": 0.9354,
+        "degree": 0.935,
         "betweenness": 1.0
       },
       "posts": [
@@ -3191,8 +3450,8 @@
     {
       "source": "acceptance",
       "target": "care",
-      "strength": 0.4883,
-      "semantic": 0.6104,
+      "strength": 0.5245,
+      "semantic": 0.6557,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3215,8 +3474,8 @@
     {
       "source": "acceptance",
       "target": "environment",
-      "strength": 0.413,
-      "semantic": 0.5162,
+      "strength": 0.3908,
+      "semantic": 0.4885,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3286,6 +3545,14 @@
     },
     {
       "source": "acceptance",
+      "target": "limits",
+      "strength": 0.5807,
+      "semantic": 0.7258,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "acceptance",
       "target": "love",
       "strength": 0.464,
       "semantic": 0.58,
@@ -3311,8 +3578,8 @@
     {
       "source": "acceptance",
       "target": "planet",
-      "strength": 0.2964,
-      "semantic": 0.3705,
+      "strength": 0.2828,
+      "semantic": 0.3536,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3321,6 +3588,14 @@
       "target": "relationships",
       "strength": 0.5237,
       "semantic": 0.6546,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "acceptance",
+      "target": "rest",
+      "strength": 0.5322,
+      "semantic": 0.6653,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3375,176 +3650,192 @@
     {
       "source": "care",
       "target": "change",
-      "strength": 0.595,
-      "semantic": 0.7437,
+      "strength": 0.6185,
+      "semantic": 0.7731,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "children",
-      "strength": 0.6086,
-      "semantic": 0.7608,
+      "strength": 0.6174,
+      "semantic": 0.7717,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "environment",
-      "strength": 0.8882,
-      "semantic": 0.8603,
+      "strength": 0.7093,
+      "semantic": 0.7616,
       "cooccurrence": 1,
-      "jaccard": 1.0
+      "jaccard": 0.5
     },
     {
       "source": "care",
       "target": "equality",
-      "strength": 0.4139,
-      "semantic": 0.5174,
+      "strength": 0.431,
+      "semantic": 0.5387,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "experience",
-      "strength": 0.6347,
-      "semantic": 0.7934,
+      "strength": 0.635,
+      "semantic": 0.7937,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "friendship",
-      "strength": 0.4449,
-      "semantic": 0.5562,
+      "strength": 0.4497,
+      "semantic": 0.5622,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "hope",
-      "strength": 0.5386,
-      "semantic": 0.6733,
+      "strength": 0.552,
+      "semantic": 0.69,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "humanity",
-      "strength": 0.4365,
-      "semantic": 0.5456,
+      "strength": 0.4431,
+      "semantic": 0.5538,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "kindness",
-      "strength": 0.4048,
-      "semantic": 0.5059,
+      "strength": 0.4077,
+      "semantic": 0.5097,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "learning",
-      "strength": 0.6032,
-      "semantic": 0.754,
+      "strength": 0.6039,
+      "semantic": 0.7549,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "life",
-      "strength": 0.6429,
-      "semantic": 0.8036,
+      "strength": 0.6542,
+      "semantic": 0.8178,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
+      "target": "limits",
+      "strength": 0.7516,
+      "semantic": 0.8145,
+      "cooccurrence": 1,
+      "jaccard": 0.5
+    },
+    {
+      "source": "care",
       "target": "love",
-      "strength": 0.5164,
-      "semantic": 0.6455,
+      "strength": 0.5227,
+      "semantic": 0.6534,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "parenting",
-      "strength": 0.5281,
-      "semantic": 0.6602,
+      "strength": 0.5282,
+      "semantic": 0.6603,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "peace",
-      "strength": 0.3757,
-      "semantic": 0.4697,
+      "strength": 0.3902,
+      "semantic": 0.4878,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "planet",
-      "strength": 0.7455,
-      "semantic": 0.6818,
+      "strength": 0.5666,
+      "semantic": 0.5832,
       "cooccurrence": 1,
-      "jaccard": 1.0
+      "jaccard": 0.5
     },
     {
       "source": "care",
       "target": "relationships",
-      "strength": 0.524,
-      "semantic": 0.6549,
+      "strength": 0.5247,
+      "semantic": 0.6559,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
+      "target": "rest",
+      "strength": 0.7776,
+      "semantic": 0.8471,
+      "cooccurrence": 1,
+      "jaccard": 0.5
+    },
+    {
+      "source": "care",
       "target": "rights",
-      "strength": 0.4673,
-      "semantic": 0.5841,
+      "strength": 0.4882,
+      "semantic": 0.6103,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "support",
-      "strength": 0.5955,
-      "semantic": 0.7444,
+      "strength": 0.6118,
+      "semantic": 0.7647,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "time",
-      "strength": 0.5619,
-      "semantic": 0.7024,
+      "strength": 0.5851,
+      "semantic": 0.7314,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "trust",
-      "strength": 0.5924,
-      "semantic": 0.7405,
+      "strength": 0.5991,
+      "semantic": 0.7489,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "vulnerability",
-      "strength": 0.5161,
-      "semantic": 0.6452,
+      "strength": 0.5015,
+      "semantic": 0.6269,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "care",
       "target": "work",
-      "strength": 0.6321,
-      "semantic": 0.7901,
+      "strength": 0.642,
+      "semantic": 0.8025,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3559,8 +3850,8 @@
     {
       "source": "change",
       "target": "environment",
-      "strength": 0.5728,
-      "semantic": 0.7161,
+      "strength": 0.5575,
+      "semantic": 0.6969,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3630,6 +3921,14 @@
     },
     {
       "source": "change",
+      "target": "limits",
+      "strength": 0.657,
+      "semantic": 0.8213,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "change",
       "target": "love",
       "strength": 0.5112,
       "semantic": 0.6391,
@@ -3655,8 +3954,8 @@
     {
       "source": "change",
       "target": "planet",
-      "strength": 0.4631,
-      "semantic": 0.5788,
+      "strength": 0.4526,
+      "semantic": 0.5658,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3665,6 +3964,14 @@
       "target": "relationships",
       "strength": 0.5524,
       "semantic": 0.6904,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "change",
+      "target": "rest",
+      "strength": 0.6446,
+      "semantic": 0.8058,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3719,8 +4026,8 @@
     {
       "source": "children",
       "target": "environment",
-      "strength": 0.4376,
-      "semantic": 0.547,
+      "strength": 0.4075,
+      "semantic": 0.5093,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3790,6 +4097,14 @@
     },
     {
       "source": "children",
+      "target": "limits",
+      "strength": 0.4312,
+      "semantic": 0.539,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "children",
       "target": "love",
       "strength": 0.9153,
       "semantic": 0.8942,
@@ -3815,8 +4130,8 @@
     {
       "source": "children",
       "target": "planet",
-      "strength": 0.3581,
-      "semantic": 0.4477,
+      "strength": 0.3328,
+      "semantic": 0.416,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3825,6 +4140,14 @@
       "target": "relationships",
       "strength": 0.5292,
       "semantic": 0.6615,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "children",
+      "target": "rest",
+      "strength": 0.5348,
+      "semantic": 0.6685,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -3879,152 +4202,168 @@
     {
       "source": "environment",
       "target": "equality",
-      "strength": 0.3976,
-      "semantic": 0.497,
+      "strength": 0.3783,
+      "semantic": 0.4729,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "experience",
-      "strength": 0.5808,
-      "semantic": 0.726,
+      "strength": 0.5611,
+      "semantic": 0.7014,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "friendship",
-      "strength": 0.4269,
-      "semantic": 0.5336,
+      "strength": 0.4156,
+      "semantic": 0.5195,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "hope",
-      "strength": 0.4594,
-      "semantic": 0.5743,
+      "strength": 0.4431,
+      "semantic": 0.5539,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "humanity",
-      "strength": 0.394,
-      "semantic": 0.4925,
+      "strength": 0.3862,
+      "semantic": 0.4827,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "kindness",
-      "strength": 0.3126,
-      "semantic": 0.3907,
+      "strength": 0.2951,
+      "semantic": 0.3689,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "learning",
-      "strength": 0.5449,
-      "semantic": 0.6811,
+      "strength": 0.5221,
+      "semantic": 0.6526,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "life",
-      "strength": 0.5738,
-      "semantic": 0.7173,
+      "strength": 0.5587,
+      "semantic": 0.6984,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "environment",
+      "target": "limits",
+      "strength": 0.501,
+      "semantic": 0.6263,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "love",
-      "strength": 0.3929,
-      "semantic": 0.4911,
+      "strength": 0.3758,
+      "semantic": 0.4697,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "parenting",
-      "strength": 0.3586,
-      "semantic": 0.4482,
+      "strength": 0.3225,
+      "semantic": 0.4031,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "peace",
-      "strength": 0.3796,
-      "semantic": 0.4745,
+      "strength": 0.3741,
+      "semantic": 0.4677,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "planet",
-      "strength": 0.8548,
-      "semantic": 0.8185,
+      "strength": 0.8853,
+      "semantic": 0.8566,
       "cooccurrence": 1,
       "jaccard": 1.0
     },
     {
       "source": "environment",
       "target": "relationships",
-      "strength": 0.4917,
-      "semantic": 0.6146,
+      "strength": 0.4777,
+      "semantic": 0.5971,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "environment",
+      "target": "rest",
+      "strength": 0.5082,
+      "semantic": 0.6353,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "rights",
-      "strength": 0.4409,
-      "semantic": 0.5511,
+      "strength": 0.4215,
+      "semantic": 0.5269,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "support",
-      "strength": 0.538,
-      "semantic": 0.6725,
+      "strength": 0.5138,
+      "semantic": 0.6423,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "time",
-      "strength": 0.5145,
-      "semantic": 0.6431,
+      "strength": 0.504,
+      "semantic": 0.63,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "trust",
-      "strength": 0.5218,
-      "semantic": 0.6522,
+      "strength": 0.498,
+      "semantic": 0.6225,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "vulnerability",
-      "strength": 0.517,
-      "semantic": 0.6462,
+      "strength": 0.506,
+      "semantic": 0.6325,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "environment",
       "target": "work",
-      "strength": 0.5731,
-      "semantic": 0.7164,
+      "strength": 0.5511,
+      "semantic": 0.6889,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4086,6 +4425,14 @@
     },
     {
       "source": "equality",
+      "target": "limits",
+      "strength": 0.4573,
+      "semantic": 0.5716,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "equality",
       "target": "love",
       "strength": 0.4256,
       "semantic": 0.532,
@@ -4113,6 +4460,14 @@
       "target": "relationships",
       "strength": 0.492,
       "semantic": 0.615,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "equality",
+      "target": "rest",
+      "strength": 0.39,
+      "semantic": 0.4875,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4214,6 +4569,14 @@
     },
     {
       "source": "experience",
+      "target": "limits",
+      "strength": 0.5095,
+      "semantic": 0.6368,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "experience",
       "target": "love",
       "strength": 0.5964,
       "semantic": 0.7455,
@@ -4239,8 +4602,8 @@
     {
       "source": "experience",
       "target": "planet",
-      "strength": 0.4669,
-      "semantic": 0.5836,
+      "strength": 0.4529,
+      "semantic": 0.5661,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4249,6 +4612,14 @@
       "target": "relationships",
       "strength": 0.6279,
       "semantic": 0.7849,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "experience",
+      "target": "rest",
+      "strength": 0.5968,
+      "semantic": 0.746,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4342,6 +4713,14 @@
     },
     {
       "source": "friendship",
+      "target": "limits",
+      "strength": 0.3692,
+      "semantic": 0.4615,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "friendship",
       "target": "love",
       "strength": 0.5729,
       "semantic": 0.7161,
@@ -4367,8 +4746,8 @@
     {
       "source": "friendship",
       "target": "planet",
-      "strength": 0.3481,
-      "semantic": 0.4352,
+      "strength": 0.3402,
+      "semantic": 0.4252,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4379,6 +4758,14 @@
       "semantic": 0.8935,
       "cooccurrence": 1,
       "jaccard": 1.0
+    },
+    {
+      "source": "friendship",
+      "target": "rest",
+      "strength": 0.483,
+      "semantic": 0.6037,
+      "cooccurrence": 0,
+      "jaccard": 0.0
     },
     {
       "source": "friendship",
@@ -4462,6 +4849,14 @@
     },
     {
       "source": "hope",
+      "target": "limits",
+      "strength": 0.4648,
+      "semantic": 0.5809,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "hope",
       "target": "love",
       "strength": 0.6121,
       "semantic": 0.7652,
@@ -4487,8 +4882,8 @@
     {
       "source": "hope",
       "target": "planet",
-      "strength": 0.4059,
-      "semantic": 0.5074,
+      "strength": 0.3901,
+      "semantic": 0.4876,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4497,6 +4892,14 @@
       "target": "relationships",
       "strength": 0.5308,
       "semantic": 0.6635,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "hope",
+      "target": "rest",
+      "strength": 0.5751,
+      "semantic": 0.7189,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4574,6 +4977,14 @@
     },
     {
       "source": "humanity",
+      "target": "limits",
+      "strength": 0.4143,
+      "semantic": 0.5178,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "humanity",
       "target": "love",
       "strength": 0.5988,
       "semantic": 0.6859,
@@ -4599,8 +5010,8 @@
     {
       "source": "humanity",
       "target": "planet",
-      "strength": 0.378,
-      "semantic": 0.4726,
+      "strength": 0.3668,
+      "semantic": 0.4585,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4609,6 +5020,14 @@
       "target": "relationships",
       "strength": 0.5058,
       "semantic": 0.6322,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "humanity",
+      "target": "rest",
+      "strength": 0.4462,
+      "semantic": 0.5577,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4678,6 +5097,14 @@
     },
     {
       "source": "kindness",
+      "target": "limits",
+      "strength": 0.2839,
+      "semantic": 0.3549,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "kindness",
       "target": "love",
       "strength": 0.5807,
       "semantic": 0.7259,
@@ -4705,6 +5132,14 @@
       "target": "relationships",
       "strength": 0.456,
       "semantic": 0.57,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "kindness",
+      "target": "rest",
+      "strength": 0.3672,
+      "semantic": 0.459,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4766,6 +5201,14 @@
     },
     {
       "source": "learning",
+      "target": "limits",
+      "strength": 0.4741,
+      "semantic": 0.5926,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "learning",
       "target": "love",
       "strength": 0.5716,
       "semantic": 0.7145,
@@ -4791,8 +5234,8 @@
     {
       "source": "learning",
       "target": "planet",
-      "strength": 0.405,
-      "semantic": 0.5062,
+      "strength": 0.3915,
+      "semantic": 0.4894,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4801,6 +5244,14 @@
       "target": "relationships",
       "strength": 0.6109,
       "semantic": 0.7637,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "learning",
+      "target": "rest",
+      "strength": 0.5458,
+      "semantic": 0.6823,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4854,6 +5305,14 @@
     },
     {
       "source": "life",
+      "target": "limits",
+      "strength": 0.5965,
+      "semantic": 0.7456,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "life",
       "target": "love",
       "strength": 0.6807,
       "semantic": 0.8509,
@@ -4879,8 +5338,8 @@
     {
       "source": "life",
       "target": "planet",
-      "strength": 0.5227,
-      "semantic": 0.6533,
+      "strength": 0.506,
+      "semantic": 0.6325,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4889,6 +5348,14 @@
       "target": "relationships",
       "strength": 0.6295,
       "semantic": 0.7869,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "life",
+      "target": "rest",
+      "strength": 0.6537,
+      "semantic": 0.8172,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4941,6 +5408,102 @@
       "jaccard": 0.0
     },
     {
+      "source": "limits",
+      "target": "love",
+      "strength": 0.3825,
+      "semantic": 0.4782,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "parenting",
+      "strength": 0.3242,
+      "semantic": 0.4053,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "peace",
+      "strength": 0.4026,
+      "semantic": 0.5033,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "planet",
+      "strength": 0.4001,
+      "semantic": 0.5002,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "relationships",
+      "strength": 0.4313,
+      "semantic": 0.5391,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "rest",
+      "strength": 0.91,
+      "semantic": 0.8876,
+      "cooccurrence": 1,
+      "jaccard": 1.0
+    },
+    {
+      "source": "limits",
+      "target": "rights",
+      "strength": 0.524,
+      "semantic": 0.655,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "support",
+      "strength": 0.5684,
+      "semantic": 0.7106,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "time",
+      "strength": 0.5555,
+      "semantic": 0.6943,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "trust",
+      "strength": 0.5125,
+      "semantic": 0.6407,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "vulnerability",
+      "strength": 0.4329,
+      "semantic": 0.5411,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "limits",
+      "target": "work",
+      "strength": 0.5456,
+      "semantic": 0.682,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
       "source": "love",
       "target": "parenting",
       "strength": 0.8346,
@@ -4959,8 +5522,8 @@
     {
       "source": "love",
       "target": "planet",
-      "strength": 0.3834,
-      "semantic": 0.4792,
+      "strength": 0.363,
+      "semantic": 0.4537,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -4969,6 +5532,14 @@
       "target": "relationships",
       "strength": 0.574,
       "semantic": 0.7175,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "love",
+      "target": "rest",
+      "strength": 0.5062,
+      "semantic": 0.6327,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -5030,6 +5601,14 @@
     },
     {
       "source": "parenting",
+      "target": "rest",
+      "strength": 0.3531,
+      "semantic": 0.4414,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "parenting",
       "target": "rights",
       "strength": 0.4029,
       "semantic": 0.5036,
@@ -5079,8 +5658,8 @@
     {
       "source": "peace",
       "target": "planet",
-      "strength": 0.3309,
-      "semantic": 0.4136,
+      "strength": 0.3256,
+      "semantic": 0.407,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -5089,6 +5668,14 @@
       "target": "relationships",
       "strength": 0.4718,
       "semantic": 0.5897,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "peace",
+      "target": "rest",
+      "strength": 0.4608,
+      "semantic": 0.576,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -5143,56 +5730,72 @@
     {
       "source": "planet",
       "target": "relationships",
-      "strength": 0.4057,
-      "semantic": 0.5072,
+      "strength": 0.3952,
+      "semantic": 0.494,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "planet",
+      "target": "rest",
+      "strength": 0.449,
+      "semantic": 0.5613,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "planet",
       "target": "rights",
-      "strength": 0.2935,
-      "semantic": 0.3669,
+      "strength": 0.2855,
+      "semantic": 0.3568,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "planet",
       "target": "support",
-      "strength": 0.3837,
-      "semantic": 0.4796,
+      "strength": 0.3706,
+      "semantic": 0.4633,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "planet",
       "target": "time",
-      "strength": 0.4811,
-      "semantic": 0.6014,
+      "strength": 0.4676,
+      "semantic": 0.5845,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "planet",
       "target": "trust",
-      "strength": 0.3868,
-      "semantic": 0.4835,
+      "strength": 0.3722,
+      "semantic": 0.4653,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "planet",
       "target": "vulnerability",
-      "strength": 0.4215,
-      "semantic": 0.5269,
+      "strength": 0.4144,
+      "semantic": 0.518,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
     {
       "source": "planet",
       "target": "work",
-      "strength": 0.4425,
-      "semantic": 0.5531,
+      "strength": 0.4283,
+      "semantic": 0.5353,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "relationships",
+      "target": "rest",
+      "strength": 0.5135,
+      "semantic": 0.6418,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -5241,6 +5844,54 @@
       "target": "work",
       "strength": 0.5936,
       "semantic": 0.742,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "rest",
+      "target": "rights",
+      "strength": 0.4602,
+      "semantic": 0.5752,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "rest",
+      "target": "support",
+      "strength": 0.5731,
+      "semantic": 0.7163,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "rest",
+      "target": "time",
+      "strength": 0.6919,
+      "semantic": 0.8649,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "rest",
+      "target": "trust",
+      "strength": 0.5259,
+      "semantic": 0.6573,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "rest",
+      "target": "vulnerability",
+      "strength": 0.4001,
+      "semantic": 0.5001,
+      "cooccurrence": 0,
+      "jaccard": 0.0
+    },
+    {
+      "source": "rest",
+      "target": "work",
+      "strength": 0.6247,
+      "semantic": 0.7809,
       "cooccurrence": 0,
       "jaccard": 0.0
     },
@@ -5388,8 +6039,8 @@
     },
     {
       "source": "acceptance",
-      "target": "peace",
-      "weight": 0.5902052
+      "target": "limits",
+      "weight": 0.59069276
     },
     {
       "source": "care",
@@ -5413,13 +6064,23 @@
     },
     {
       "source": "care",
+      "target": "rest",
+      "weight": 0.68738047
+    },
+    {
+      "source": "care",
       "target": "environment",
-      "weight": 0.68667539
+      "weight": 0.63283938
     },
     {
       "source": "care",
       "target": "learning",
       "weight": 0.66007805
+    },
+    {
+      "source": "care",
+      "target": "limits",
+      "weight": 0.62361529
     },
     {
       "source": "care",
@@ -5448,13 +6109,13 @@
     },
     {
       "source": "change",
-      "target": "support",
-      "weight": 0.73168084
+      "target": "limits",
+      "weight": 0.73500974
     },
     {
       "source": "change",
-      "target": "life",
-      "weight": 0.73113599
+      "target": "support",
+      "weight": 0.73168084
     },
     {
       "source": "change",
@@ -5478,6 +6139,11 @@
     },
     {
       "source": "change",
+      "target": "rest",
+      "weight": 0.72244856
+    },
+    {
+      "source": "change",
       "target": "vulnerability",
       "weight": 0.47800922
     },
@@ -5495,6 +6161,11 @@
       "source": "children",
       "target": "work",
       "weight": 0.67572704
+    },
+    {
+      "source": "children",
+      "target": "rest",
+      "weight": 0.64372439
     },
     {
       "source": "children",
@@ -5573,11 +6244,6 @@
     },
     {
       "source": "experience",
-      "target": "planet",
-      "weight": 0.39277812
-    },
-    {
-      "source": "experience",
       "target": "relationships",
       "weight": 0.67440868
     },
@@ -5618,6 +6284,11 @@
     },
     {
       "source": "hope",
+      "target": "rest",
+      "weight": 0.76544266
+    },
+    {
+      "source": "hope",
       "target": "peace",
       "weight": 0.7477627
     },
@@ -5633,11 +6304,6 @@
     },
     {
       "source": "hope",
-      "target": "support",
-      "weight": 0.70748849
-    },
-    {
-      "source": "hope",
       "target": "kindness",
       "weight": 0.55294543
     },
@@ -5645,6 +6311,11 @@
       "source": "hope",
       "target": "love",
       "weight": 0.69898252
+    },
+    {
+      "source": "hope",
+      "target": "support",
+      "weight": 0.70748849
     },
     {
       "source": "hope",
@@ -5723,13 +6394,28 @@
     },
     {
       "source": "life",
-      "target": "rights",
-      "weight": 0.60319178
+      "target": "rest",
+      "weight": 0.7451648
     },
     {
       "source": "life",
       "target": "trust",
       "weight": 0.5737648
+    },
+    {
+      "source": "limits",
+      "target": "rest",
+      "weight": 0.68988119
+    },
+    {
+      "source": "limits",
+      "target": "rights",
+      "weight": 0.63511201
+    },
+    {
+      "source": "limits",
+      "target": "support",
+      "weight": 0.600142
     },
     {
       "source": "love",
@@ -5762,6 +6448,21 @@
       "weight": 0.45181797
     },
     {
+      "source": "planet",
+      "target": "rest",
+      "weight": 0.42129421
+    },
+    {
+      "source": "rest",
+      "target": "time",
+      "weight": 0.88106818
+    },
+    {
+      "source": "rest",
+      "target": "work",
+      "weight": 0.73883291
+    },
+    {
       "source": "rights",
       "target": "support",
       "weight": 0.69705101
@@ -5792,5 +6493,5 @@
       "weight": 0.46919496
     }
   ],
-  "source_signature": "0e376d9f5730d4c3e2d61dad74c731848d5d6d4631a17405184a2921f8d3e44a"
+  "source_signature": "ce186e5cfedd82dbaf6d2fd80c8ccdd98c68eea499b676027a6443415b14f7f5"
 }
